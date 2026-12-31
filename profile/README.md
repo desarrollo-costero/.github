@@ -13,7 +13,9 @@ Plataforma reutilizable de notificaciones push para empresas. Permite segmentar 
 | Repositorio | Descripción | Estado |
 | --- | --- | --- |
 | [app-notificator-hub-core](https://github.com/desarrollo-costero/app-notificator-hub-core) | Backend NestJS + PostgreSQL + Prisma con Web Push/VAPID, autenticación JWT, roles, segmentación geográfica, registro de entregas y cliente web reutilizable. | Privado · En desarrollo |
-| [app-notificator-hub-admin](https://github.com/desarrollo-costero/app-notificator-hub-admin) | Panel administrativo Next.js para gestionar empresas, ubicaciones, códigos postales, avisos, publicaciones, entregas y usuarios del equipo. | Privado · Inicio |
+| [app-notificator-hub-admin](https://github.com/desarrollo-costero/app-notificator-hub-admin) | Panel administrativo Next.js para gestionar empresas, ubicaciones, códigos postales, avisos, publicaciones, entregas, usuarios del equipo e integración del cliente web. | Privado · En desarrollo |
+| [app-notificator-hub-pwa-example](https://github.com/desarrollo-costero/app-notificator-hub-pwa-example) | PWA de ejemplo para clientes finales, configurable en modo compartido o de una sola empresa, con feed de avisos y suscripción a notificaciones. | Privado · En desarrollo |
+| [app-notificator-hub-infra](https://github.com/desarrollo-costero/app-notificator-hub-infra) | Infraestructura como código para desplegar instancias del producto en Render, separada de los repositorios de aplicación. | Privado · En desarrollo |
 
 ### Soporte y tickets
 
@@ -41,6 +43,7 @@ Aplicación para solicitar servicios de aire acondicionado: mantenimiento, repar
 - **Datos:** PostgreSQL, MySQL y Prisma
 - **Integraciones:** Web Push/VAPID, Telegram y APIs REST
 - **Automatización:** Python y Playwright
+- **Infraestructura:** Render Blueprints e infraestructura como código
 
 ## Forma de trabajo
 
